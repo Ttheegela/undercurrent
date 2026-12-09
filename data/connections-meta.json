@@ -1,8 +1,8 @@
 {
   "label": "OpenSanctions connections",
   "source_url": "https://www.opensanctions.org/datasets/sanctions/",
-  "checked_at": "2026-12-08T14:59:14Z",
+  "checked_at": "2026-12-09T17:28:10Z",
   "status": "fresh",
-  "updated_at": "2026-12-08T14:59:14Z",
-  "record_count": 12458
+  "updated_at": "2026-12-09T17:28:10Z",
+  "record_count": 12485
 }

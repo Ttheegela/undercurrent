@@ -3,33 +3,34 @@
     "us": {
       "label": "United States",
       "source_url": "https://www.trade.gov/consolidated-screening-list",
-      "checked_at": "2026-12-16T14:57:16Z",
+      "checked_at": "2026-12-17T10:39:12Z",
       "status": "fresh",
-      "updated_at": "2026-12-16T14:57:16Z",
-      "record_count": 55452
+      "updated_at": "2026-12-17T10:39:12Z",
+      "record_count": 55425
     },
     "uk": {
       "label": "United Kingdom",
       "source_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-      "checked_at": "2026-12-16T14:57:16Z",
+      "checked_at": "2026-12-17T10:39:12Z",
       "status": "fresh",
-      "updated_at": "2026-12-16T14:57:16Z",
-      "record_count": 12330
+      "updated_at": "2026-12-17T10:39:12Z",
+      "record_count": 12329
     },
     "eu": {
       "label": "European Union",
       "source_url": "https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions",
-      "checked_at": "2026-12-16T14:57:16Z",
-      "status": "fresh",
+      "checked_at": "2026-12-17T10:39:12Z",
+      "status": "kept-previous",
+      "error": "ValueError: eu: missing columns ['Entity_LogicalId', 'Entity_DesignationDate', 'Entity_Regulation_Programme', 'Entity_Regulation_PublicationUrl', 'NameAlias_WholeName']",
       "updated_at": "2026-12-16T14:57:16Z",
       "record_count": 24646
     },
     "un": {
       "label": "United Nations",
       "source_url": "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list",
-      "checked_at": "2026-12-16T14:57:16Z",
+      "checked_at": "2026-12-17T10:39:12Z",
       "status": "fresh",
-      "updated_at": "2026-12-16T14:57:16Z",
+      "updated_at": "2026-12-17T10:39:12Z",
       "record_count": 3695
     }
   }

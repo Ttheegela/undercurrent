@@ -3,34 +3,34 @@
     "us": {
       "label": "United States",
       "source_url": "https://www.trade.gov/consolidated-screening-list",
-      "checked_at": "2026-12-17T10:39:12Z",
+      "checked_at": "2026-12-18T10:08:20Z",
       "status": "fresh",
-      "updated_at": "2026-12-17T10:39:12Z",
-      "record_count": 55425
+      "updated_at": "2026-12-18T10:08:20Z",
+      "record_count": 55424
     },
     "uk": {
       "label": "United Kingdom",
       "source_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-      "checked_at": "2026-12-17T10:39:12Z",
+      "checked_at": "2026-12-18T10:08:20Z",
       "status": "fresh",
-      "updated_at": "2026-12-17T10:39:12Z",
-      "record_count": 12329
+      "updated_at": "2026-12-18T10:08:20Z",
+      "record_count": 12330
     },
     "eu": {
       "label": "European Union",
       "source_url": "https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions",
-      "checked_at": "2026-12-17T10:39:12Z",
+      "checked_at": "2026-12-18T10:08:20Z",
       "status": "kept-previous",
-      "error": "ValueError: eu: missing columns ['Entity_LogicalId', 'Entity_DesignationDate', 'Entity_Regulation_Programme', 'Entity_Regulation_PublicationUrl', 'NameAlias_WholeName']",
+      "error": "HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect",
       "updated_at": "2026-12-16T14:57:16Z",
       "record_count": 24646
     },
     "un": {
       "label": "United Nations",
       "source_url": "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list",
-      "checked_at": "2026-12-17T10:39:12Z",
+      "checked_at": "2026-12-18T10:08:20Z",
       "status": "fresh",
-      "updated_at": "2026-12-17T10:39:12Z",
+      "updated_at": "2026-12-18T10:08:20Z",
       "record_count": 3695
     }
   }

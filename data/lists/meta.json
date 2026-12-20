@@ -3,23 +3,23 @@
     "us": {
       "label": "United States",
       "source_url": "https://www.trade.gov/consolidated-screening-list",
-      "checked_at": "2026-12-19T09:42:43Z",
+      "checked_at": "2026-12-20T09:47:30Z",
       "status": "fresh",
-      "updated_at": "2026-12-19T09:42:43Z",
+      "updated_at": "2026-12-20T09:47:30Z",
       "record_count": 55579
     },
     "uk": {
       "label": "United Kingdom",
       "source_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-      "checked_at": "2026-12-19T09:42:43Z",
+      "checked_at": "2026-12-20T09:47:30Z",
       "status": "fresh",
-      "updated_at": "2026-12-19T09:42:43Z",
+      "updated_at": "2026-12-20T09:47:30Z",
       "record_count": 12330
     },
     "eu": {
       "label": "European Union",
       "source_url": "https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions",
-      "checked_at": "2026-12-19T09:42:43Z",
+      "checked_at": "2026-12-20T09:47:30Z",
       "status": "kept-previous",
       "error": "HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect",
       "updated_at": "2026-12-16T14:57:16Z",
@@ -28,9 +28,9 @@
     "un": {
       "label": "United Nations",
       "source_url": "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list",
-      "checked_at": "2026-12-19T09:42:43Z",
+      "checked_at": "2026-12-20T09:47:30Z",
       "status": "fresh",
-      "updated_at": "2026-12-19T09:42:43Z",
+      "updated_at": "2026-12-20T09:47:30Z",
       "record_count": 3695
     }
   }

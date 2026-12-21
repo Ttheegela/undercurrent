@@ -1814,7 +1814,7 @@ const mapShips = () => (mapRead ??= (() => {
   const raw = JSON.parse(readFileSync("stories/shadow-fleet/network/fleet-data.json", "utf8"));
   const linked = new Map();
   for (const e of raw.edges.filter((x) => x.y === "flagged_in")) linked.set(e.s, [...(linked.get(e.s) ?? []), e.t.slice(3)]);
-  return raw.nodes.filter((n) => n.id.startsWith("IMO")).map((n) => ({ ...n, flags: new Set([...(linked.get(n.id) ?? []), n.flag_us, n.flag_now].filter(Boolean)) }));
+  return raw.nodes.filter((n) => n.id.startsWith("IMO")).map((n) => ({ ...n, programs: n.programs ?? [], listed_by: n.listed_by ?? [], flags: new Set([...(linked.get(n.id) ?? []), n.flag_us, n.flag_now].filter(Boolean)) }));
 })());
 const tanker = (s) => /tanker/i.test(s.ship_type ?? "");
 const inGroups = (...groups) => mapShips().filter((s) => groups.every((g) => s.programs.includes(g)));

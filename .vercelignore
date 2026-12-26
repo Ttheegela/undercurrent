@@ -12,3 +12,4 @@ requirements-dev.txt
 .venv
 .superpowers
 build
+CLAUDE.md

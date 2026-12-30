@@ -1,8 +1,8 @@
 {
   "label": "US lobbying (LDA)",
   "source_url": "https://lda.gov/api/redoc/v1/",
-  "checked_at": "2026-12-29T11:48:38Z",
+  "checked_at": "2026-12-30T11:24:15Z",
   "status": "fresh",
-  "updated_at": "2026-12-29T11:48:38Z",
+  "updated_at": "2026-12-30T11:24:15Z",
   "record_count": 1511
 }
